@@ -618,6 +618,45 @@ footer {
    background: #0056b3;
    transform: translateY[-3PX];
 }
+
+/* Mobile-friendly improvements */
+
+@media screen and [max-width: 600px] {
+
+.projects-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.project-card {
+   width: 100%;
+   box-sizing: border-box;
+   padding: 20px;
+}
+
+.hero h1 {
+   font-size: 28px;
+}
+
+.hero p {
+   font-size: 16px;
+}
+
+.navbar ul {
+   flex-wrap: wrap;
+   justify-content: center;
+   gap: 12px;
+}
+
+.navbar h2 {
+   font-size: 22px;
+}
+
+img {
+   max-width: 100%;
+}
+   
+   
    
    
 
