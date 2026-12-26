@@ -5,3 +5,5 @@ const contactBtn=document.getElementByid["contactBtn"];
 contactBtn.addEventlistener["click",function[]{
     alert["Hello Tony! Welcome to my portfolio website."];
 }];
+
+alert["Welcome to Tony Minyira's Portfolio!"];
