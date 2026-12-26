@@ -655,6 +655,22 @@ footer {
 img {
    max-width: 100%;
 }
+
+.cv-button {
+   display: inline-block;
+   background: white;
+   color: #0758d6;
+   padding: 12px 25px;
+   border-radius: 10px;
+   text-decoration: none;
+   font-weight: bold;
+   margin: 15px 0;
+   transition: 0.3s;
+}
+
+.cv-button:hover {
+   background: #e5edff;
+   transform: translateY[-3px];
    
    
    
